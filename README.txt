@@ -16,6 +16,5 @@ This repository contains Python scripts for hand gesture recognition using compu
 - Mediapipe
 - Other dependencies as needed
 
-## How to Run
 
-1. Install dependencies:
+
